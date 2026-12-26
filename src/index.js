@@ -25,6 +25,9 @@ app.use(
 
 app.use(express.json());
 
+app.get("/", (req, res) => {
+    res.send("Node.js Backend is running successfully!");
+  });
 // Your existing routes
 app.use("/api/users", require("./routes/userRoutes"));
 
